@@ -1,0 +1,17 @@
+Users
+  ↓
+DNS
+  ↓
+CDN / WAF (Cloudflare / Front Door)
+  ↓
+Azure Application Gateway (L7 + SSL + WAF)
+  ↓
+Internal Load Balancer
+  ↓
+NGINX Ingress Controller
+  ↓
+Kubernetes Services
+  ↓
+Pods (Microservices)
+  ↓
+Databases / APIs
